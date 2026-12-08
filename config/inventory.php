@@ -44,4 +44,17 @@ return [
         'default_loan_days' => null,
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Dummy Data Password
+    |--------------------------------------------------------------------------
+    |
+    | Password given to the core accounts created by "php artisan app:dummy-data",
+    | and accepted for them when the database has no users yet. The command
+    | refuses to run while this is empty.
+    |
+    */
+
+    'dummy_data_password' => env('DUMMY_DATA_PASSWORD'),
+
 ];
